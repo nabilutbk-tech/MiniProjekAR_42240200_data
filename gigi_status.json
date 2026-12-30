@@ -2,55 +2,23 @@
   "mahasiswa_nama": "Muhamad Nabil Ghibran Naufal",
   "mahasiswa_nim": "42240200",
   "topik": "AR Anatomi Gigi & Simulasi Karies",
-  "versi_konten": 2,
+  "versi_konten": 1,
   "kondisi_default": "SEHAT",
-  "model_height_m": 0.3,
+  "model_height_m": 0.2,
   "warna_sehat": "#F3EEDC",
   "warna_karies": "#5C3A21",
   "pesan": "Konten edukasi umum, bukan pengganti pemeriksaan dokter gigi.",
   "bagian_gigi": [
-    {
-      "id": "mahkota",
-      "nama": "Mahkota",
-      "info": "Bagian gigi yang terlihat di atas gusi, dilapisi enamel."
-    },
-    {
-      "id": "enamel",
-      "nama": "Enamel",
-      "info": "Lapisan terluar yang paling keras. Tidak memiliki saraf, tetapi dapat larut oleh asam dari bakteri plak."
-    },
-    {
-      "id": "dentin",
-      "nama": "Dentin",
-      "info": "Lapisan di bawah enamel yang lebih lunak. Karies menyebar lebih cepat di sini dan gigi mulai terasa ngilu."
-    },
-    {
-      "id": "pulpa",
-      "nama": "Pulpa",
-      "info": "Bagian dalam berisi saraf dan pembuluh darah. Karies yang mencapai pulpa menimbulkan nyeri hebat."
-    },
-    {
-      "id": "akar",
-      "nama": "Akar",
-      "info": "Menahan gigi di tulang rahang dan tertutup gusi."
-    }
+    {"id": "mahkota", "nama": "Mahkota", "info": "Bagian gigi yang terlihat di atas gusi, dilapisi enamel."},
+    {"id": "enamel", "nama": "Enamel", "info": "Lapisan terluar yang paling keras. Tidak memiliki saraf, tetapi dapat larut oleh asam dari bakteri plak."},
+    {"id": "dentin", "nama": "Dentin", "info": "Lapisan di bawah enamel yang lebih lunak. Karies menyebar lebih cepat di sini dan gigi mulai terasa ngilu."},
+    {"id": "pulpa", "nama": "Pulpa", "info": "Bagian dalam berisi saraf dan pembuluh darah. Karies yang mencapai pulpa menimbulkan nyeri hebat."},
+    {"id": "akar", "nama": "Akar", "info": "Menahan gigi di tulang rahang dan tertutup gusi."}
   ],
   "karies_tahap": [
-    {
-      "tahap": 1,
-      "nama": "Demineralisasi enamel",
-      "info": "Muncul bercak putih atau kusam. Pada tahap ini masih dapat dipulihkan dengan fluoride dan kebersihan gigi yang baik."
-    },
-    {
-      "tahap": 2,
-      "nama": "Karies mencapai dentin",
-      "info": "Terbentuk lubang dan gigi ngilu terhadap makanan manis, dingin, atau panas. Biasanya perlu ditambal dokter gigi."
-    },
-    {
-      "tahap": 3,
-      "nama": "Karies mendekati pulpa",
-      "info": "Nyeri berdenyut dan berisiko infeksi. Perlu perawatan segera oleh dokter gigi."
-    }
+    {"tahap": 1, "nama": "Demineralisasi enamel", "info": "Muncul bercak putih atau kusam. Pada tahap ini masih dapat dipulihkan dengan fluoride dan kebersihan gigi yang baik."},
+    {"tahap": 2, "nama": "Karies mencapai dentin", "info": "Terbentuk lubang dan gigi ngilu terhadap makanan manis, dingin, atau panas. Biasanya perlu ditambal dokter gigi."},
+    {"tahap": 3, "nama": "Karies mendekati pulpa", "info": "Nyeri berdenyut dan berisiko infeksi. Perlu perawatan segera oleh dokter gigi."}
   ],
   "tips_perawatan": [
     "Sikat gigi 2 kali sehari selama sekitar 2 menit dengan pasta gigi berfluoride.",
@@ -58,5 +26,5 @@
     "Batasi makanan dan minuman manis, terutama di antara waktu makan.",
     "Periksakan gigi ke dokter gigi secara rutin, sekitar setiap 6 bulan."
   ],
-  "updated_at": "2026-12-30T19:15:00+07:00"
+  "updated_at": "2026-12-30T10:00:00+07:00"
 }
